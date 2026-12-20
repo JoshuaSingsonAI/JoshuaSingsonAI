@@ -29,3 +29,12 @@ I bridge the gap between **software systems, data integrity, and front-line busi
 ### 📌 Featured Repositories
 * **[ecommerce-catalog-validator](https://github.com/JoshuaSingsonAI/ecommerce-catalog-validator):** Automated Python ETL script that ingests multi-vendor product catalogs, normalizes attributes with RegEx, validates URLs, and generates error reports.
 * **[bicola-ner](https://github.com/JoshuaSingsonAI/bicola-ner):** Natural Language Processing and Named Entity Recognition pipeline for Central Bikol. Features transformer fine-tuning, custom annotated dataset, and Flask visualization app.
+
+---
+
+### 🔄 CI Status
+[![bicola-ner CI](https://img.shields.io/github/actions/workflow/status/JoshuaSingsonAI/bicola-ner/validate-dataset.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=bicola-ner)](https://github.com/JoshuaSingsonAI/bicola-ner/actions/workflows/validate-dataset.yml)
+[![scrapeforge CI](https://img.shields.io/github/actions/workflow/status/JoshuaSingsonAI/scrapeforge/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=scrapeforge)](https://github.com/JoshuaSingsonAI/scrapeforge/actions/workflows/ci.yml)
+[![pdf-diagram-extractor CI](https://img.shields.io/github/actions/workflow/status/JoshuaSingsonAI/pdf-diagram-extractor/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=pdf-diagram-extractor)](https://github.com/JoshuaSingsonAI/pdf-diagram-extractor/actions)
+[![ecommerce-catalog-validator CI](https://img.shields.io/github/actions/workflow/status/JoshuaSingsonAI/ecommerce-catalog-validator/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=ecommerce-catalog-validator)](https://github.com/JoshuaSingsonAI/ecommerce-catalog-validator/actions)
+
