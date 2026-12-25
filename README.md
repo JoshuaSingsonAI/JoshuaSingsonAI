@@ -26,9 +26,13 @@ I bridge the gap between **software systems, data integrity, and front-line busi
 
 ---
 
-### 📌 Featured Repositories
-* **[ecommerce-catalog-validator](https://github.com/JoshuaSingsonAI/ecommerce-catalog-validator):** Automated Python ETL script that ingests multi-vendor product catalogs, normalizes attributes with RegEx, validates URLs, and generates error reports.
-* **[bicola-ner](https://github.com/JoshuaSingsonAI/bicola-ner):** Natural Language Processing and Named Entity Recognition pipeline for Central Bikol. Features transformer fine-tuning, custom annotated dataset, and Flask visualization app.
+### 📌 Featured Projects
+| Project | Description | Stack | License | Release |
+| :--- | :--- | :--- | :--- | :--- |
+| **[bicola-ner](https://github.com/JoshuaSingsonAI/bicola-ner)** | Named Entity Recognition dataset, annotation guidelines, and transfer-learning pipelines for Central Bikol. | Python, spaCy, calamanCy, HuggingFace | [MIT](https://github.com/JoshuaSingsonAI/bicola-ner/blob/main/LICENSE) | [`v1.0.0`](https://github.com/JoshuaSingsonAI/bicola-ner/releases/tag/v1.0.0) |
+| **[scrapeforge](https://github.com/JoshuaSingsonAI/scrapeforge)** | E-commerce scraper with a visual Chrome Extension selector, Streamlit UI, and local Ollama AI enrichment. | Python, Scrapling, Typer, Streamlit, Ollama | [MIT](https://github.com/JoshuaSingsonAI/scrapeforge/blob/main/LICENSE) | [`v1.0.0`](https://github.com/JoshuaSingsonAI/scrapeforge/releases/tag/v1.0.0) |
+| **[pdf-diagram-extractor](https://github.com/JoshuaSingsonAI/pdf-diagram-extractor)** | CLI pipeline that downloads PDFs from a CSV, extracts embedded diagrams via Poppler, and upscales to 1440p PNGs. | Python, Poppler, ImageMagick | [MIT](https://github.com/JoshuaSingsonAI/pdf-diagram-extractor/blob/main/LICENSE) | [`v1.0.0`](https://github.com/JoshuaSingsonAI/pdf-diagram-extractor/releases/tag/v1.0.0) |
+| **[ecommerce-catalog-validator](https://github.com/JoshuaSingsonAI/ecommerce-catalog-validator)** | Automated Python ETL script that ingests, normalizes, and validates multi-vendor product catalogs with error reporting. | Python, RegEx, CSV/ETL | [MIT](https://github.com/JoshuaSingsonAI/ecommerce-catalog-validator/blob/main/LICENSE) | [Releases](https://github.com/JoshuaSingsonAI/ecommerce-catalog-validator/releases) |
 
 ---
 
