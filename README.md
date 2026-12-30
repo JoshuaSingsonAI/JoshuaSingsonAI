@@ -36,6 +36,15 @@ I bridge the gap between **software systems, data integrity, and front-line busi
 
 ---
 
+### 🔬 Research Highlight: Central Bikol NLP
+**[BicolaNER (`bicola-ner`)](https://github.com/JoshuaSingsonAI/bicola-ner)** is my BS Computer Science thesis project advancing Named Entity Recognition (NER) for **Central Bikol**, a low-resource Austronesian language spoken in the Bicol Region of the Philippines.
+
+- **Cross-Lingual Transfer Learning:** Adapts **spaCy (v3.x)** and **calamanCy** (pre-trained Tagalog vector/transformer pipelines) with custom Central Bikol tokenization rules to overcome low-resource data scarcity.
+- **Annotated Corpus (`nerCombined.jsonl`):** 221 sentences (6,185 tokens) and **372 entity spans** across **`ORG`** (135), **`PER`** (134), and **`LOC`** (103) in Prodigy/spaCy-compatible JSONL format.
+- **Reproducible Tooling:** Includes a [HuggingFace `datasets` loader](https://github.com/JoshuaSingsonAI/bicola-ner/blob/main/loaders/hf_dataset.py), [dataset statistics CLI](https://github.com/JoshuaSingsonAI/bicola-ner/blob/main/scripts/dataset_stats.py), [`calamanCy.ipynb`](https://github.com/JoshuaSingsonAI/bicola-ner/blob/main/calamanCy.ipynb) training notebook, and [annotation guidelines](https://github.com/JoshuaSingsonAI/bicola-ner/tree/main/Guide).
+
+---
+
 ### 🔄 CI Status
 [![bicola-ner CI](https://img.shields.io/github/actions/workflow/status/JoshuaSingsonAI/bicola-ner/validate-dataset.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=bicola-ner)](https://github.com/JoshuaSingsonAI/bicola-ner/actions/workflows/validate-dataset.yml)
 [![scrapeforge CI](https://img.shields.io/github/actions/workflow/status/JoshuaSingsonAI/scrapeforge/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=scrapeforge)](https://github.com/JoshuaSingsonAI/scrapeforge/actions/workflows/ci.yml)
